@@ -17,8 +17,16 @@ node_modules
 scss
 Makefile
 README.md
+CHANGELOG.md
+CODEOWNERS
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
 *.zip
 /vendor
 .make
 .rsync-exclude
 docs
+/*.min.css
+/*.min.css.map
+/*.min.js
+/*.min.js.map

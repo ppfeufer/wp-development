@@ -5,6 +5,9 @@ prepare-release: pot
 	@echo "Preparing a release"
 	@echo "===================="
 	@read -p "New Version Number: " new_version; \
+	# Update plugin file with new version and copyright year \
+	current_year=$$(date +%Y); \
+	sed -i -E "/^[[:space:]]*[*][[:space:]]*@copyright/s/-[0-9]{4}/-$$current_year/" $(plugin_file); \
 	sed -i "/ * @version /c\ * @version $$new_version" $(plugin_file); \
 	sed -i "/ * Version: /c\ * Version: $$new_version" $(plugin_file); \
 	# Update the version in package.json and rebuild node modules \
@@ -19,7 +22,7 @@ prepare-release: pot
 # Create a new release archive
 .PHONY: release-archive
 release-archive:
-	@echo "Creating a new release archive …"
+	@echo "Creating a new release archive…"
 	@rm -f $(plugin_slug).zip
 	@rm -rf $(plugin_slug)/
 	@rsync \

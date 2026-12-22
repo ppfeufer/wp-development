@@ -6,7 +6,8 @@
  *
  * @package MyNamespace\MyPlugin
  * @author H. Peter Pfeufer
- * @copyright 2021 H. Peter Pfeufer
+ * @copyright 2021-2026 H. Peter Pfeufer
+ * @link https://github.com/ppfeufer/my-plugin
  * @license GPL-3.0-or-later
  * @version 1.0.0
  *
@@ -23,6 +24,7 @@
  * Domain Path: /l10n
  * License: GPLv3
  * License URI:
+ * Update URI: https://github.com/ppfeufer/my-plugin/releases
  */
 
 namespace MyNamespace\MyPlugin;

@@ -2,42 +2,19 @@
 <module type="WEB_MODULE" version="4">
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/wp-content/plugins/borlabs-cookie/classes" isTestSource="false" packagePrefix="Borlabs" />
+      <sourceFolder url="file://$MODULE_DIR$/wp-content/mu-plugins" isTestSource="false" packagePrefix="WordPress" />
       <sourceFolder url="file://$MODULE_DIR$/wp-content/plugins/enlighter/modules" isTestSource="false" packagePrefix="Enlighter" />
       <sourceFolder url="file://$MODULE_DIR$/wp-content/plugins/enlighter/modules/core" isTestSource="false" packagePrefix="Enlighter" />
-      <sourceFolder url="file://$MODULE_DIR$/wp-content/plugins/ml-slider/lib/appsero/src" isTestSource="false" packagePrefix="Appsero" />
-      <sourceFolder url="file://$MODULE_DIR$/wp-content/plugins/safe-svg/includes" isTestSource="false" packagePrefix="SafeSVG" />
-      <sourceFolder url="file://$MODULE_DIR$/wp-content/plugins/searchwp/includes" isTestSource="false" packagePrefix="SearchWP" />
       <sourceFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-crontrol/src" isTestSource="false" packagePrefix="Crontrol" />
-      <sourceFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-statistics/src" isTestSource="false" packagePrefix="WP_Statistics" />
-      <sourceFolder url="file://$MODULE_DIR$/wp-content/themes/jobfactory-theme/src" isTestSource="false" packagePrefix="JobFactoryTheme" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/pp-wp-memory-usage/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-ldap-login/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-plugin-boilerplate/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-taxonomy-author-rights/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-zfinder-gomi/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-zfinder-lkwi/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/themes/gp-master-theme/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/themes/jobfactory-theme/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/themes/likat-intranet-theme/vendor/gettext" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/themes/ppfeufer/vendor/gettext" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/pp-wp-basic-security/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-zfinder/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/themes/relaunch4-theme/vendor/gettext" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/pp-wordpress-tweaks/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/searchwp-customizations/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/mega-forms-local-captcha/vendor/gettext" />
       <excludeFolder url="file://$MODULE_DIR$/_pastebin_" />
       <excludeFolder url="file://$MODULE_DIR$/.idea/dataSources" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/jobfactory-talentfinder/.vscode" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wiro-news-rest-api-client/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wiro-news-rest-api-server/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/themes/inrostock-messe-theme/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-clickup-customer-portal/vendor/gettext" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/pp-wp-show-ids/vendor/gettext" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/download-button-shortcode/vendor/gettext" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/themes/eve-online/vendor/gettext" />
-      <excludeFolder url="file://$MODULE_DIR$/wp-content/cache" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/uploads" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/download-button-shortcode/vendor" />
       <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/pp-wordpress-tweaks/vendor" />
@@ -51,6 +28,7 @@
       <excludeFolder url="file://$MODULE_DIR$/.vale-styles/Microsoft" />
       <excludeFolder url="file://$MODULE_DIR$/.vale-styles/Readability" />
       <excludeFolder url="file://$MODULE_DIR$/.vale-styles/write-good" />
+      <excludeFolder url="file://$MODULE_DIR$/wp-content/plugins/wp-settings-framework/vendor" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
